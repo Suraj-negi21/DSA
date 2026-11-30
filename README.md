@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Suraj-negi21/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Suraj-negi21/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Suraj-negi21/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/Suraj-negi21/DSA/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Suraj-negi21/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Suraj-negi21/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Suraj-negi21/DSA/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Suraj-negi21/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Suraj-negi21/DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Suraj-negi21/DSA/tree/master/0509-fibonacci-number) |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Suraj-negi21/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Suraj-negi21/DSA/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Suraj-negi21/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0234-palindrome-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Suraj-negi21/DSA/tree/master/0496-next-greater-element-i) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Suraj-negi21/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Suraj-negi21/DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
