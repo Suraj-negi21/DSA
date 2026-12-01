@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/Suraj-negi21/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Suraj-negi21/DSA/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/Suraj-negi21/DSA/tree/master/0191-number-of-1-bits) |
 ## Sorting
 |  |
 | ------- |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Suraj-negi21/DSA/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Suraj-negi21/DSA/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Suraj-negi21/DSA/tree/master/0342-power-of-four) |
 ## Memoization
