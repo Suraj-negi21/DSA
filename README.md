@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Suraj-negi21/DSA/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Suraj-negi21/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Suraj-negi21/DSA/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/Suraj-negi21/DSA/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Suraj-negi21/DSA/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Suraj-negi21/DSA/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/Suraj-negi21/DSA/tree/master/0412-fizz-buzz) |
 ## Hash Table
 |  |
 | ------- |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Suraj-negi21/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Suraj-negi21/DSA/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Suraj-negi21/DSA/tree/master/0058-length-of-last-word) |
+| [0412-fizz-buzz](https://github.com/Suraj-negi21/DSA/tree/master/0412-fizz-buzz) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Suraj-negi21/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Suraj-negi21/DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Suraj-negi21/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
