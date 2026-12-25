@@ -1,46 +1,28 @@
 class Solution {
 public:
-    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
-
-        if(preorder.empty()) return nullptr;
-
-        auto root = new TreeNode(preorder[0]);
-
-        int leftsubtree = 0;
-
-        for(int val : inorder) {
-            if(val == root->val) {
+    TreeNode* helper(vector<int>&preorder,vector<int>&inorder,int prestart,int preend,int instart,int inend){
+        if(prestart>preend){
+            return NULL;
+        }
+        auto root=new TreeNode(preorder[prestart]);
+        auto leftsubtree=0;
+        for(int i=instart;i<=inend;i++){
+            if(inorder[i]==root->val){
+                leftsubtree=i;
                 break;
             }
-            leftsubtree++;
         }
-
-        vector<int> preleft, preright;
-        vector<int> inleft, inright;
-
-        // Left subtree preorder
-        for(int i = 1; i <= leftsubtree; i++) {
-            preleft.push_back(preorder[i]);
-        }
-
-        // Right subtree preorder
-        for(int i = leftsubtree + 1; i < preorder.size(); i++) {
-            preright.push_back(preorder[i]);
-        }
-
-        // Left subtree inorder
-        for(int i = 0; i < leftsubtree; i++) {
-            inleft.push_back(inorder[i]);
-        }
-
-        // Right subtree inorder
-        for(int i = leftsubtree + 1; i < inorder.size(); i++) {
-            inright.push_back(inorder[i]);
-        }
-
-        root->left = buildTree(preleft, inleft);
-        root->right = buildTree(preright, inright);
-
+        auto leftsubbbb=leftsubtree-instart;
+        root->left=helper(preorder,inorder,prestart+1,prestart+leftsubbbb,instart,leftsubtree-1);
+        root->right=helper(preorder,inorder,prestart+leftsubbbb+1,preend,leftsubtree+1,inend);
         return root;
+
+
+    }
+    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
+
+       int n=preorder.size();
+       return helper(preorder,inorder,0,n-1,0,n-1);
+
     }
 };
