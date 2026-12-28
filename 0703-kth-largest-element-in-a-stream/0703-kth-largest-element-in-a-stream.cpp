@@ -3,22 +3,24 @@ class KthLargest {
     using MinHEAP = priority_queue<T, vector<T>, greater<T>>;
     MinHEAP<int> pq;
     int k;
+    void insert(int val){
+        pq.push(val);
+            if(pq.size()>k){
+                pq.pop();
+            }
+    }
 public:
 
     KthLargest(int k, vector<int>& nums) {
+        this->k=k;
         for(int num:nums){
-            pq.push(num);
-            if(pq.size()>k){
-                pq.pop();
+            insert(num);
             }
-        }this->k=k;
-    }
+        }
+    
     
     int add(int val) {
-         pq.push(val);
-            if(pq.size()>k){
-                pq.pop();
-            }
+         insert(val);
             return pq.top();
     }
 };
