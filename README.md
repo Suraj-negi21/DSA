@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Suraj-negi21/DSA/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/Suraj-negi21/DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Suraj-negi21/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1470-shuffle-the-array](https://github.com/Suraj-negi21/DSA/tree/master/1470-shuffle-the-array) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/Suraj-negi21/DSA/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Suraj-negi21/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
 ## Design
 |  |
 | ------- |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Suraj-negi21/DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Suraj-negi21/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/Suraj-negi21/DSA/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Suraj-negi21/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Merge Sort
@@ -427,8 +430,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Suraj-negi21/DSA/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Suraj-negi21/DSA/tree/master/0455-assign-cookies) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
