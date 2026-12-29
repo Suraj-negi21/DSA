@@ -7,10 +7,15 @@ public:
         int ans=0;
         while(i<j){
             if(people[i] + people [j] <=limit){
-                i++;
+                 i++;
+                 ans++;
+                 j--;
             }
-            ans++;
-            j--;
+            else{
+                ans++;
+                j--;
+            }
+           
         }
         if(i==j){
             ans++;
