@@ -1,8 +1,7 @@
 class Solution {
 public:
     int findContentChildren(vector<int>& g, vector<int>& s) {
-        sort(g.begin(),g.end());
-        sort(s.begin(),s.end());
+       
         int childrensize=g.size();
         int cookiesize=s.size();
         int i=0;
