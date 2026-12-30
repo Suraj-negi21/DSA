@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Suraj-negi21/DSA/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/Suraj-negi21/DSA/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Suraj-negi21/DSA/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/Suraj-negi21/DSA/tree/master/0057-insert-interval) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Suraj-negi21/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Suraj-negi21/DSA/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/Suraj-negi21/DSA/tree/master/0088-merge-sorted-array) |
