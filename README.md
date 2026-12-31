@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Suraj-negi21/DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Suraj-negi21/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
+| [1024-video-stitching](https://github.com/Suraj-negi21/DSA/tree/master/1024-video-stitching) |
 | [1094-car-pooling](https://github.com/Suraj-negi21/DSA/tree/master/1094-car-pooling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Suraj-negi21/DSA/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Suraj-negi21/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/Suraj-negi21/DSA/tree/master/0509-fibonacci-number) |
+| [1024-video-stitching](https://github.com/Suraj-negi21/DSA/tree/master/1024-video-stitching) |
 ## Queue
 |  |
 | ------- |
@@ -438,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/Suraj-negi21/DSA/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
+| [1024-video-stitching](https://github.com/Suraj-negi21/DSA/tree/master/1024-video-stitching) |
 ## Quicksort
 |  |
 | ------- |
