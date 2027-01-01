@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/Suraj-negi21/DSA/tree/master/1094-car-pooling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Suraj-negi21/DSA/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1470-shuffle-the-array](https://github.com/Suraj-negi21/DSA/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Suraj-negi21/DSA/tree/master/1929-concatenation-of-array) |
 ## Matrix
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Suraj-negi21/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1094-car-pooling](https://github.com/Suraj-negi21/DSA/tree/master/1094-car-pooling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Suraj-negi21/DSA/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## Merge Sort
 |  |
 | ------- |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/Suraj-negi21/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1094-car-pooling](https://github.com/Suraj-negi21/DSA/tree/master/1094-car-pooling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Suraj-negi21/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Suraj-negi21/DSA/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -441,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Suraj-negi21/DSA/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Suraj-negi21/DSA/tree/master/0881-boats-to-save-people) |
 | [1024-video-stitching](https://github.com/Suraj-negi21/DSA/tree/master/1024-video-stitching) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Suraj-negi21/DSA/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## Quicksort
 |  |
 | ------- |
